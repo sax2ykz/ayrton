@@ -77,9 +77,9 @@ Me motiva aprender nuevas tecnologías, trabajar en equipo y contribuir al desar
 
 ## 📂 Proyectos Destacados
 
-- **[NutriPoint](https://github.com/sax2ykz/NutriPoint)** – Plataforma de venta de suplementos deportivos (Java Web + MySQL + Bootstrap + Tomcat)  
+- **[NutriPoint](https://github.com/sax2ykz/TiendaSuplementos)** – Plataforma de venta de suplementos deportivos (Java Web + MySQL + Bootstrap + Tomcat)  
 - **[Blog Digital – Backend](https://github.com/sax2ykz/apirestblog)** y **[Frontend](https://github.com/sax2ykz/BlogTP)** – Blog de noticias tecnológicas (Spring Boot + JWT + Thymeleaf + Bootstrap)  
-- **[EduTrack – Backend](https://github.com/sax2ykz/edutrack-back)** y **[Frontend](https://github.com/sax2ykz/edutrack-front)** – Seguimiento académico y gestión de cursos (React + Spring Boot + JWT + MySQL)
+- **[EduTrack – Backend](https://github.com/mofuel/EduTrack)** y **[Frontend](https://github.com/mofuel/EduTrackFront)** – Seguimiento académico y gestión de cursos (React + Spring Boot + JWT + MySQL)
 
 ---
 
