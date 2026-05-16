@@ -1,6 +1,6 @@
 <!-- Encabezado con animación -->
 <h1>Hola 👋, soy Ayrton</h1>
-<h3 align="center">💻 Ingeniero de Sistemas en formación | Apasionado por Java, la Web y la Ciberseguridad</h3>
+<h3 align="center">💻 Ingeniero de Sistemas | Java y la Ciberseguridad</h3>
 
 **Estudiante de Ingeniería de Sistemas e Informática** (8° ciclo) en la Universidad del Perú. Apasionado por el desarrollo backend, las bases de datos y la creación de soluciones tecnológicas eficientes y seguras.
 
