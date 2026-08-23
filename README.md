@@ -2,7 +2,7 @@
 <h1>Hola 👋, soy Ayrton</h1>
 <h3 align="center">💻 Ingeniero de Sistemas | Java y la Ciberseguridad</h3>
 
-**Estudiante de Ingeniería de Sistemas e Informática** (8° ciclo) en la Universidad del Perú. Apasionado por el desarrollo backend, las bases de datos y la creación de soluciones tecnológicas eficientes y seguras.
+**Estudiante de Ingeniería de Sistemas e Informática** (9° ciclo). Apasionado por el desarrollo backend, las bases de datos y la creación de soluciones tecnológicas eficientes y seguras.
 
 Con experiencia académica en Java, Spring Boot y MySQL, y conocimientos en frontend con React y Angular.
 Interesado en seguridad informática, redes y análisis de datos con Power BI.
